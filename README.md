@@ -6,6 +6,31 @@
 
 I build cloud data pipelines that bring together REST APIs, databases, and SFTP files for analytics and reporting. I use Python and SQL for ingestion, transformation, and validation, and apply DevOps practices to make pipelines reproducible and easier to maintain.
 
+## From source data to trusted reporting
+
+```mermaid
+flowchart TD
+    API["REST APIs"] --> Stage["Ingest and stage"]
+    DB["SQL Server"] --> Stage
+    Files["SFTP files"] --> Stage
+    Stage --> Transform["Standardize and transform"]
+    Transform --> Check{"Quality checks pass?"}
+    Check -->|Yes| Publish["Publish curated datasets"]
+    Check -->|No| Review["Investigate exceptions"]
+    Review -->|Reprocess corrected records| Transform
+    Publish --> Reports["BI dashboards and analytics"]
+    classDef source fill:#ede9fe,stroke:#7c3aed,color:#251449
+    classDef process fill:#dbeafe,stroke:#2563eb,color:#10264b
+    classDef quality fill:#fef3c7,stroke:#b45309,color:#432705
+    classDef output fill:#d1fae5,stroke:#047857,color:#042e24
+    class API,DB,Files source
+    class Stage,Transform process
+    class Check,Review quality
+    class Publish,Reports output
+```
+
+**A pipeline check I care about:** If a sales batch arrives twice, check the transaction keys before publishing and reconcile record counts and revenue totals against the source. That keeps duplicate transactions from inflating the dashboard.
+
 ## What I work on
 
 - **Mortgage finance:** Azure-based ETL that combines REST API and SQL Server data for loan portfolio analytics, servicing performance, and credit risk reporting.
@@ -47,3 +72,4 @@ I build cloud data pipelines that bring together REST APIs, databases, and SFTP 
 [![Quote card](https://quotes-github-readme.vercel.app/api?type=horizontal&hideBorder&theme=catppuccin_mocha)](https://github.com/piyushsuthar/github-readme-quotes)
 
 ![Profile views](https://komarev.com/ghpvc/?username=ranazr&style=flat-square&color=855bf7)
+

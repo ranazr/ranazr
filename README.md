@@ -59,12 +59,6 @@ flowchart TD
 
 [LinkedIn](https://www.linkedin.com/in/rana-nazar/) · [Medium](https://medium.com/rananzr)
 
-## GitHub activity
-
-![Rana's GitHub stats](https://github-readme-stats.vercel.app/api?username=ranazr&hideBorder&theme=radical&show_icons=true)
-![Rana's most-used languages](https://github-readme-stats.vercel.app/api/top-langs?username=ranazr&hideBorder&layout=compact&theme=radical)
-
-![Animated contribution snake](https://raw.githubusercontent.com/madushadhanushka/github-readme/output/github-contribution-snake.svg)
 
 ## Just for fun
 
